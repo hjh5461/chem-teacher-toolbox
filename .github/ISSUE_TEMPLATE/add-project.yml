@@ -1,0 +1,60 @@
+name: 推荐新项目
+description: 推荐一个适合师范化学专业同学的开源项目
+title: "[推荐] owner/repo"
+labels: ["项目推荐"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！提交前请先确认项目满足 [收录标准](https://github.com/hjh5461/chem-teacher-toolbox/blob/main/CONTRIBUTING.md)。
+
+  - type: input
+    id: repo
+    attributes:
+      label: 项目地址
+      description: GitHub 仓库链接或 owner/repo
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: input
+    id: stars
+    attributes:
+      label: 大致星标数
+      placeholder: "例如：35k"
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议分类
+      options:
+        - 🤖 AI 做 PPT
+        - 🎞️ PPT 与演示工具
+        - 📝 Word 与 Office 办公
+        - 🔄 文档转换与 OCR
+        - 🧪 化学专业工具箱
+        - 🔬 化学教学与可视化
+        - 📚 教学资源与教材
+        - 🧠 笔记、导图与绘图
+        - 🎓 论文与文献科研
+        - 📖 备考与记忆
+        - 🎨 字体与设计素材
+        - ⚡ 通用效率工具
+        - 建议新增分类
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话介绍
+      description: 用一句中文说明这个项目是做什么的
+      placeholder: 例如：AI 把文档或主题直接做成原生 PowerPoint
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由（可选）
+      description: 它能为 PPT / Word / 化学教学 / 备考带来什么帮助？

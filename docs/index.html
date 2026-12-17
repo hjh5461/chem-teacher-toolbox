@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>化学师范生效率工具箱 · Chem Teacher Toolbox</title>
+<meta name="description" content="为师范化学专业同学精选的高星开源项目：PPT 演示、Word 文档、化学教学、教资备考与学术效率。">
+<meta name="theme-color" content="#070a12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="化学师范生效率工具箱 · Chem Teacher Toolbox">
+<meta property="og:title" content="🧪 化学师范生效率工具箱 · Chem Teacher Toolbox">
+<meta property="og:description" content="为师范化学专业同学精选的高星开源项目：PPT 演示、Word 文档、化学教学、教资备考与学术效率。">
+<meta property="og:url" content="https://hjh5461.github.io/chem-teacher-toolbox/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="🧪 化学师范生效率工具箱 · Chem Teacher Toolbox">
+<meta name="twitter:description" content="为师范化学专业同学精选的高星开源项目：PPT 演示、Word 文档、化学教学、教资备考与学术效率。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #070a12;
+    --panel: rgba(255, 255, 255, .045);
+    --panel-strong: rgba(255, 255, 255, .07);
+    --border: rgba(255, 255, 255, .09);
+    --text: #e8ecf8;
+    --muted: #93a0bd;
+    --accent: #10b981;
+    --accent-2: #22d3ee;
+    --star: #fbbf24;
+    --radius: 18px;
+    --max: 1180px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: var(--text);
+    background: var(--bg);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: -20% -10%;
+    z-index: -2;
+    background:
+      radial-gradient(620px 420px at 12% 8%, rgba(16, 185, 129, .22), transparent 62%),
+      radial-gradient(720px 520px at 88% 4%, rgba(34, 211, 238, .16), transparent 62%),
+      radial-gradient(820px 620px at 50% 105%, rgba(236, 72, 153, .10), transparent 65%);
+    filter: blur(18px);
+    pointer-events: none;
+  }
+
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+    pointer-events: none;
+  }
+
+  a { color: inherit; }
+
+  .hero {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 92px 24px 42px;
+    text-align: center;
+  }
+
+  .kicker {
+    font-size: 12px;
+    letter-spacing: .38em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    opacity: .9;
+  }
+
+  h1 {
+    margin: 18px 0 16px;
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.08;
+    letter-spacing: -.02em;
+    background: linear-gradient(115deg, #ffffff 15%, #6ee7b7 48%, #67e8f9 85%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .subtitle {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .stat {
+    min-width: 128px;
+    padding: 14px 22px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--panel);
+    backdrop-filter: blur(12px);
+  }
+
+  .stat strong {
+    display: block;
+    font-size: 26px;
+    line-height: 1.2;
+    background: linear-gradient(120deg, #34d399, #67e8f9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .stat span {
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  .hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform .2s ease, border-color .2s ease, background .2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, .24);
+    background: var(--panel-strong);
+  }
+
+  .btn.primary {
+    border-color: transparent;
+    background: linear-gradient(120deg, #059669, #06b6d4);
+    color: #fff;
+    box-shadow: 0 10px 34px rgba(5, 150, 105, .32);
+  }
+
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid var(--border);
+    background: rgba(7, 10, 18, .74);
+    backdrop-filter: blur(18px);
+  }
+
+  .toolbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 14px 24px;
+  }
+
+  .search {
+    position: relative;
+    flex: 1 1 280px;
+  }
+
+  .search::before {
+    content: "🔍";
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    font-size: 14px;
+    opacity: .7;
+    pointer-events: none;
+  }
+
+  .search input {
+    width: 100%;
+    padding: 12px 16px 12px 42px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    outline: none;
+    background: var(--panel);
+    color: var(--text);
+    font-size: 14px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+  }
+
+  .search input::placeholder { color: #6f7c99; }
+
+  .search input:focus {
+    border-color: rgba(16, 185, 129, .62);
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, .15);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip-btn {
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: color .2s ease, border-color .2s ease, background .2s ease;
+  }
+
+  .chip-btn:hover {
+    color: var(--text);
+    border-color: rgba(255, 255, 255, .24);
+  }
+
+  .chip-btn.active {
+    border-color: transparent;
+    background: linear-gradient(120deg, rgba(5, 150, 105, .92), rgba(6, 182, 212, .85));
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(5, 150, 105, .28);
+  }
+
+  .count {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  main {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 38px 24px 88px;
+  }
+
+  .section {
+    margin-bottom: 54px;
+    scroll-margin-top: 116px;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .section-head h2 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: -.01em;
+  }
+
+  .section-head .num {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  .tagline {
+    margin: 7px 0 20px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .025));
+    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+  }
+
+  .card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(420px 220px at 100% 0%, rgba(16, 185, 129, .14), transparent 70%);
+    opacity: 0;
+    transition: opacity .25s ease;
+    pointer-events: none;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(16, 185, 129, .46);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, .36);
+  }
+
+  .card:hover::after { opacity: 1; }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .repo {
+    color: #dbeafe;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    text-decoration: none;
+    word-break: break-word;
+  }
+
+  .repo:hover {
+    color: #a5b4fc;
+    text-decoration: underline;
+  }
+
+  .stars {
+    flex: none;
+    padding: 4px 9px;
+    border: 1px solid rgba(251, 191, 36, .22);
+    border-radius: 999px;
+    background: rgba(251, 191, 36, .08);
+    color: var(--star);
+    font-size: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .stars:hover { background: rgba(251, 191, 36, .16); }
+
+  .desc {
+    flex: 1;
+    margin: 0;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.65;
+  }
+
+  .card .chip {
+    align-self: flex-start;
+    padding: 3px 9px;
+    border: 1px solid rgba(16, 185, 129, .2);
+    border-radius: 999px;
+    background: rgba(16, 185, 129, .1);
+    color: #6ee7b7;
+    font-size: 11px;
+  }
+
+  .empty {
+    padding: 80px 20px;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  .empty-emoji {
+    margin-bottom: 12px;
+    font-size: 46px;
+  }
+
+  footer {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 34px 24px 54px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: center;
+  }
+
+  footer a {
+    color: #a5b4fc;
+    text-decoration: none;
+  }
+
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    .hero { padding-top: 64px; }
+    .toolbar-inner { padding: 12px 16px; }
+    .count { width: 100%; margin-left: 0; }
+    main { padding: 28px 16px 64px; }
+    .cards { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card, .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Chem Teacher Toolbox</div>
+  <h1>🧪 化学师范生效率工具箱</h1>
+  <p class="subtitle">为师范化学专业同学精选的高星开源项目：PPT 演示、Word 文档、化学教学、教资备考与学术效率。</p>
+  <div class="stats">
+    <div class="stat"><strong id="stat-projects">0</strong><span>个实用项目</span></div>
+    <div class="stat"><strong id="stat-stars">0</strong><span>合计星标</span></div>
+    <div class="stat"><strong id="stat-categories">0</strong><span>个分类</span></div>
+  </div>
+  <div class="hero-links">
+    <a class="btn primary" href="https://github.com/hjh5461/chem-teacher-toolbox" target="_blank" rel="noopener">⭐ GitHub 仓库</a>
+    <a class="btn" href="https://github.com/hjh5461/chem-teacher-toolbox/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">🤝 参与贡献</a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="search">
+      <input id="search" type="search" placeholder="搜索项目、描述或分类… 按 / 聚焦" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="chips" id="chips"></div>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main>
+  <div id="grid"></div>
+  <div class="empty" id="empty" hidden>
+    <div class="empty-emoji">🕵️</div>
+    <p>没有找到匹配的项目，换个关键词试试？</p>
+  </div>
+</main>
+
+<footer>
+  <p>数据更新于 <span id="updated">—</span> · 星标数为约数 · <a href="https://github.com/hjh5461/chem-teacher-toolbox/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a></p>
+  <p>用 ❤️ 维护 · 欢迎提交 PR 补充更多适合师范化学的好项目</p>
+</footer>
+
+<script id="gems-data" type="application/json">
+{
+  "owner": "hjh5461",
+  "repo": "chem-teacher-toolbox",
+  "updated": "2026-12-17",
+  "totals": {
+    "projects": 113,
+    "stars": 3057300,
+    "categories": 12
+  },
+  "categories": [
+    {
+      "id": "ai-ppt",
+      "emoji": "🤖",
+      "name": "AI 做 PPT",
+      "tagline": "把大纲、文档或一句话变成可编辑的演示文稿，备课和汇报的提效利器。",
+      "projects": [
+        {
+          "repo": "hugohe3/ppt-master",
+          "desc": "AI 把文档或主题直接做成原生 PowerPoint，支持形状、动画、图表与自定义模板",
+          "stars": 85183
+        },
+        {
+          "repo": "zarazhangrui/frontend-slides",
+          "desc": "借助编程 Agent 的前端技能，在网页上生成漂亮幻灯片",
+          "stars": 34647
+        },
+        {
+          "repo": "alchaincyf/huashu-design",
+          "desc": "花叔 Design：一句话生成可编辑 PPTX、信息图、封面与动画等设计交付物",
+          "stars": 32434
+        },
+        {
+          "repo": "op7418/guizang-ppt-skill",
+          "desc": "归藏 PPT Skill：让 AI Agent 生成杂志风、瑞士风的高质感 HTML 幻灯片",
+          "stars": 31417
+        },
+        {
+          "repo": "Anionex/banana-slides",
+          "desc": "一站式 AI PPT 应用：上传模板和素材，一句话生成大纲并可导出可编辑 PPT",
+          "stars": 16230
+        },
+        {
+          "repo": "genspark-ai/genoffice",
+          "desc": "免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手",
+          "stars": 15206
+        },
+        {
+          "repo": "tw93/Kami",
+          "desc": "给 AI Agent 用的排版规则与模板，导出 PDF、PNG 与可编辑 PowerPoint",
+          "stars": 12851
+        },
+        {
+          "repo": "ningzimu/codex-ppt-skill",
+          "desc": "GPT-Image-2 PPT 技能：在 Codex 等 Agent 中生成图片型 PowerPoint 演示",
+          "stars": 8572
+        },
+        {
+          "repo": "GordenSun/GordenPPTSkill",
+          "desc": "AI 友好的 PPT 构建技能：17 套中文 PPTX 模板，支持无损改文字（个人/科研用途）",
+          "stars": 4604
+        },
+        {
+          "repo": "sligter/LandPPT",
+          "desc": "基于大模型的演示文稿生成平台，自动把文档内容转成专业 PPT",
+          "stars": 3671
+        }
+      ]
+    },
+    {
+      "id": "presentation",
+      "emoji": "🎞️",
+      "name": "PPT 与演示工具",
+      "tagline": "从模板、排版到生成，装机必备的演示文稿工具箱。",
+      "projects": [
+        {
+          "repo": "hakimel/reveal.js",
+          "desc": "经典的 HTML 演示框架，用网页做幻灯片，支持 Markdown 与丰富插件",
+          "stars": 72785
+        },
+        {
+          "repo": "slidevjs/slidev",
+          "desc": "面向开发者的 Markdown 演示文稿工具，写 Markdown 就能做幻灯片",
+          "stars": 49867
+        },
+        {
+          "repo": "iamgio/quarkdown",
+          "desc": "给 Markdown 加超能力：从想法到论文、演示、网站、书籍一站搞定",
+          "stars": 16441
+        },
+        {
+          "repo": "marp-team/marp",
+          "desc": "Markdown 演示文稿生态入口，用 Markdown 写 PPT 并导出 PDF / PPTX",
+          "stars": 12851
+        },
+        {
+          "repo": "maaslalani/slides",
+          "desc": "终端里的 Markdown 演示工具，极客风的课堂演示方案",
+          "stars": 11729
+        },
+        {
+          "repo": "pipipi-pikachu/PPTist",
+          "desc": "在线 PowerPoint 编辑器，复刻常用功能，支持 AI PPT 与本地 PPTX 预览",
+          "stars": 9548
+        },
+        {
+          "repo": "gitbrent/PptxGenJS",
+          "desc": "用 JavaScript 生成 PowerPoint 的库，可批量生成与数据驱动出图",
+          "stars": 6482
+        },
+        {
+          "repo": "scanny/python-pptx",
+          "desc": "用 Python 创建和编辑 PowerPoint 的经典库，自动化生成课件的好帮手",
+          "stars": 3616
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "emoji": "📝",
+      "name": "Word 与 Office 办公",
+      "tagline": "文档处理、格式转换与 Office 自动化，写教案和论文更省心。",
+      "projects": [
+        {
+          "repo": "KnifeLemon/Filee",
+          "desc": "免费开源文件转换器，离线拖拽即可转换 300+ 格式（Word / PPT / PDF / 图片等）",
+          "stars": 37127
+        },
+        {
+          "repo": "iOfficeAI/OfficeCLI",
+          "desc": "专为 AI Agent 打造的 Office 套件，无需安装 Office 即可读写 Word / Excel / PPT",
+          "stars": 34105
+        },
+        {
+          "repo": "dream-num/univer",
+          "desc": "开源 Office SDK，把编辑、计算、协作和文件处理能力嵌入应用",
+          "stars": 32669
+        },
+        {
+          "repo": "firecrawl/anydoc",
+          "desc": "把 Word、PowerPoint、Excel、PDF、EPUB 转成干净 Markdown 的工具",
+          "stars": 24014
+        },
+        {
+          "repo": "kekingcn/kkFileView",
+          "desc": "通用文件在线预览项目，支持 Office、PDF、图片、压缩包等格式在线预览",
+          "stars": 14905
+        },
+        {
+          "repo": "LaoFeng-mouse/flyingmouse-format",
+          "desc": "飞鼠格式：Windows 免费离线格式转换工具，支持文档 / 表格 / PPT / PDF 互转与 OCR",
+          "stars": 7566
+        },
+        {
+          "repo": "mwilliamson/mammoth.js",
+          "desc": "把 Word .docx 文档转成干净 HTML，适合发布到网页或公众号",
+          "stars": 6365
+        },
+        {
+          "repo": "dolanmiu/docx",
+          "desc": "用 JS / TS 优雅地生成和修改 .docx 文档，适合批量生成教案与证书",
+          "stars": 6033
+        },
+        {
+          "repo": "ONLYOFFICE/DesktopEditors",
+          "desc": "开源桌面办公套件，支持文档、表格、演示、PDF 表单，兼容 Office 格式",
+          "stars": 5952
+        },
+        {
+          "repo": "python-openxml/python-docx",
+          "desc": "用 Python 创建和修改 Word 文档的经典库，自动排版、批量替换轻松搞定",
+          "stars": 5794
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "emoji": "🔄",
+      "name": "文档转换与 OCR",
+      "tagline": "PDF / Word / PPT 互转、扫描件识别、论文翻译，一份资料多种用法。",
+      "projects": [
+        {
+          "repo": "microsoft/markitdown",
+          "desc": "微软出品：把各类文件和 Office 文档一键转成 Markdown",
+          "stars": 202390
+        },
+        {
+          "repo": "PaddlePaddle/PaddleOCR",
+          "desc": "百度飞桨 OCR 工具包，把 PDF 和图片转成结构化数据，支持 100+ 语言",
+          "stars": 94573
+        },
+        {
+          "repo": "opendatalab/MinerU",
+          "desc": "把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强",
+          "stars": 85317
+        },
+        {
+          "repo": "docling-project/docling",
+          "desc": "文档解析与转换利器，为生成式 AI 准备干净的文档数据",
+          "stars": 72081
+        },
+        {
+          "repo": "hiroi-sora/Umi-OCR",
+          "desc": "开源免费离线 OCR：截屏、批量图片、PDF 识别，自动排除水印页眉页脚",
+          "stars": 49524
+        },
+        {
+          "repo": "datalab-to/marker",
+          "desc": "高精度 PDF 转 Markdown + JSON，公式、表格、图片都能保留",
+          "stars": 41286
+        },
+        {
+          "repo": "PDFMathTranslate/PDFMathTranslate",
+          "desc": "AI 全文翻译 PDF 并完整保留排版，外文教材和论文双语对照神器",
+          "stars": 39103
+        },
+        {
+          "repo": "ocrmypdf/OCRmyPDF",
+          "desc": "给扫描版 PDF 加上 OCR 文字层，让扫描件可搜索、可复制",
+          "stars": 35574
+        },
+        {
+          "repo": "opendataloader-project/opendataloader-pdf",
+          "desc": "面向 AI 的开源 PDF 解析器，输出结构化数据",
+          "stars": 30468
+        },
+        {
+          "repo": "C4illin/ConvertX",
+          "desc": "自托管在线文件转换器，支持 1000+ 格式互转",
+          "stars": 19888
+        },
+        {
+          "repo": "pymupdf/PyMuPDF",
+          "desc": "功能丰富的 PDF 提取、渲染、编辑工具包，新版支持高质量 Markdown 转换",
+          "stars": 11337
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "emoji": "🧪",
+      "name": "化学专业工具箱",
+      "tagline": "分子绘制、量化计算、元素周期表与化学信息学，化学人的专业外挂。",
+      "projects": [
+        {
+          "repo": "deepchem/deepchem",
+          "desc": "面向药物发现、量子化学与材料科学的深度学习平台",
+          "stars": 7204
+        },
+        {
+          "repo": "rdkit/rdkit",
+          "desc": "化学信息学事实标准工具包，分子读写、描述符计算与结构处理",
+          "stars": 3745
+        },
+        {
+          "repo": "chemprop/chemprop",
+          "desc": "用消息传递神经网络预测分子性质，化学 + AI 科研入门常用",
+          "stars": 2548
+        },
+        {
+          "repo": "openmm/openmm",
+          "desc": "高性能 GPU 分子模拟工具包，计算化学与分子动力学研究必备",
+          "stars": 2069
+        },
+        {
+          "repo": "pyscf/pyscf",
+          "desc": "Python 量子化学模块，写几行代码就能做量化计算",
+          "stars": 1750
+        },
+        {
+          "repo": "lmmentel/awesome-python-chemistry",
+          "desc": "Python 化学相关包与工具清单，想用编程解决化学问题从这里找",
+          "stars": 1460
+        },
+        {
+          "repo": "openbabel/openbabel",
+          "desc": "化学数据格式「翻译官」，支持数千种分子格式互转",
+          "stars": 1423
+        },
+        {
+          "repo": "psi4/psi4",
+          "desc": "开源量子化学电子结构计算软件，C++ 内核 + Python 驱动",
+          "stars": 1251
+        },
+        {
+          "repo": "3dmol/3Dmol.js",
+          "desc": "WebGL 加速的分子图形库，在网页里展示可旋转的 3D 分子",
+          "stars": 1041
+        },
+        {
+          "repo": "epam/ketcher",
+          "desc": "基于 Web 的分子结构绘制器，在线画结构式与反应式",
+          "stars": 962
+        },
+        {
+          "repo": "Bowserinator/Periodic-Table-JSON",
+          "desc": "完整的元素周期表 JSON 数据，做课件、程序和可视化都方便",
+          "stars": 736
+        },
+        {
+          "repo": "bjodah/chempy",
+          "desc": "Python 化学计算包：化学计量、平衡、动力学与单位换算",
+          "stars": 659
+        },
+        {
+          "repo": "cclib/cclib",
+          "desc": "解析与处理计算化学日志文件的工具，量化计算结果分析好帮手",
+          "stars": 436
+        },
+        {
+          "repo": "lmmentel/mendeleev",
+          "desc": "Python 元素周期表库，查询元素、离子、同位素的各种物性数据",
+          "stars": 310
+        },
+        {
+          "repo": "mhchem/MathJax-mhchem",
+          "desc": "MathJax 化学方程式扩展，在网页和 Markdown 里漂亮地排版化学式",
+          "stars": 108
+        }
+      ]
+    },
+    {
+      "id": "chem-teaching",
+      "emoji": "🔬",
+      "name": "化学教学与可视化",
+      "tagline": "教学动画、分子模型与互动元素周期表，让课堂演示更直观。",
+      "projects": [
+        {
+          "repo": "3b1b/manim",
+          "desc": "3Blue1Brown 的数学动画引擎，制作讲解视频与教学动画的天花板",
+          "stars": 97844
+        },
+        {
+          "repo": "ManimCommunity/manim",
+          "desc": "社区维护的 Manim：用 Python 制作数学、化学教学动画的框架",
+          "stars": 44309
+        },
+        {
+          "repo": "3b1b/videos",
+          "desc": "3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画",
+          "stars": 11618
+        },
+        {
+          "repo": "OpenChemistry/avogadrolibs",
+          "desc": "Avogadro 的 3D 渲染、可视化与数据分析库",
+          "stars": 721
+        },
+        {
+          "repo": "SeanWong17/Future-Style-Periodic-Table",
+          "desc": "赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图",
+          "stars": 698
+        },
+        {
+          "repo": "cagrimertbakirci/periodum",
+          "desc": "开源交互式元素周期表，适合课堂演示与自学探索",
+          "stars": 403
+        },
+        {
+          "repo": "baotlake/periodic-table-pro",
+          "desc": "元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全",
+          "stars": 382
+        },
+        {
+          "repo": "OpenChemistry/avogadroapp",
+          "desc": "Avogadro 高级分子编辑器，跨平台分子建模与可视化",
+          "stars": 278
+        }
+      ]
+    },
+    {
+      "id": "teaching",
+      "emoji": "📚",
+      "name": "教学资源与教材",
+      "tagline": "教材、公开课、课件与师范生权益，备课和考证都用得上。",
+      "projects": [
+        {
+          "repo": "TapXWorld/ChinaTextbook",
+          "desc": "小初高与大学 PDF 教材合集，备课、试讲和教资备考的教材库",
+          "stars": 85923
+        },
+        {
+          "repo": "microsoft/ai-edu",
+          "desc": "微软面向中国学生、教师与 IT 从业者的 AI 教育资源",
+          "stars": 14152
+        },
+        {
+          "repo": "zhanwen/MathModel",
+          "desc": "数学建模竞赛优秀论文、算法、LaTeX 模板与课件合集",
+          "stars": 12569
+        },
+        {
+          "repo": "happycola233/tchMaterial-parser",
+          "desc": "国家中小学智慧教育平台电子课本下载工具，获取 PDF 电子课本",
+          "stars": 8150
+        },
+        {
+          "repo": "oppia/oppia",
+          "desc": "免费的在线学习平台，让优质教育触手可及",
+          "stars": 7056
+        },
+        {
+          "repo": "ivmm/Student-resources",
+          "desc": "学生与教师可享受的教育优惠权益汇总（软件、云服务、硬件等）",
+          "stars": 6229
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "emoji": "🧠",
+      "name": "笔记、导图与绘图",
+      "tagline": "整理教案、知识框架与实验流程图，把零散想法变成体系。",
+      "projects": [
+        {
+          "repo": "excalidraw/excalidraw",
+          "desc": "手绘风虚拟白板，随手画实验装置图、概念图与课堂板书",
+          "stars": 137571
+        },
+        {
+          "repo": "mermaid-js/mermaid",
+          "desc": "用文本生成流程图、时序图、思维导图，Markdown 里直接画图",
+          "stars": 91549
+        },
+        {
+          "repo": "toeverything/AFFiNE",
+          "desc": "下一代知识库：笔记、白板、文档一体，隐私优先可自托管",
+          "stars": 83016
+        },
+        {
+          "repo": "marktext/marktext",
+          "desc": "简洁优雅的 Markdown 编辑器，支持 Windows / macOS / Linux",
+          "stars": 65025
+        },
+        {
+          "repo": "jgraph/drawio-desktop",
+          "desc": "draw.io 官方桌面版，画流程图、实验装置图与结构示意图",
+          "stars": 64483
+        },
+        {
+          "repo": "siyuan-note/siyuan",
+          "desc": "开源、隐私优先的知识工作空间，支持块级引用与本地存储",
+          "stars": 47727
+        },
+        {
+          "repo": "plait-board/drawnix",
+          "desc": "一体化开源白板：思维导图、流程图、自由画一个都不少",
+          "stars": 15179
+        },
+        {
+          "repo": "Zettlr/Zettlr",
+          "desc": "面向学术写作的一站式 Markdown 工作台，支持引用与导出",
+          "stars": 14037
+        },
+        {
+          "repo": "markmap/markmap",
+          "desc": "用纯文本 Markdown 生成可交互思维导图",
+          "stars": 13379
+        },
+        {
+          "repo": "wanglin2/mind-map",
+          "desc": "SimpleMindMap 思绪思维导图，功能强大的在线思维导图工具",
+          "stars": 13251
+        },
+        {
+          "repo": "vnotex/vnote",
+          "desc": "以 Markdown、思维导图、Typst 为核心的多功能笔记平台",
+          "stars": 13108
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "emoji": "🎓",
+      "name": "论文与文献科研",
+      "tagline": "文献管理、翻译润色、引文样式与排版，毕业论文和科研入门一条龙。",
+      "projects": [
+        {
+          "repo": "binary-husky/gpt_academic",
+          "desc": "为 LLM 打造的学术交互界面，优化论文阅读、润色、翻译与写作",
+          "stars": 71786
+        },
+        {
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "desc": "把 AI Agent 变成科研助手：177 个科研技能覆盖化学、生物、医学等",
+          "stars": 60798
+        },
+        {
+          "repo": "typst/typst",
+          "desc": "强大易学的标记式排版系统，LaTeX 的现代替代方案",
+          "stars": 57912
+        },
+        {
+          "repo": "KaTeX/KaTeX",
+          "desc": "网页端高速数学公式排版库，写 Markdown 时渲染公式必备",
+          "stars": 20614
+        },
+        {
+          "repo": "overleaf/overleaf",
+          "desc": "开源在线协作 LaTeX 编辑器，写论文与课程报告",
+          "stars": 18432
+        },
+        {
+          "repo": "rendercv/rendercv",
+          "desc": "面向学术与工程背景的简历生成器，用 YAML 生成漂亮 CV",
+          "stars": 18149
+        },
+        {
+          "repo": "zotero/zotero",
+          "desc": "免费易用的文献管理工具：收集、整理、批注、引用与共享",
+          "stars": 16223
+        },
+        {
+          "repo": "windingwind/zotero-pdf-translate",
+          "desc": "Zotero 划词翻译插件，支持 20+ 翻译服务，读外文文献必备",
+          "stars": 12460
+        },
+        {
+          "repo": "guaguastandup/zotero-pdf2zh",
+          "desc": "Zotero 的 PDF 多语言翻译插件，保留排版双语对照",
+          "stars": 8921
+        },
+        {
+          "repo": "windingwind/zotero-better-notes",
+          "desc": "Zotero 笔记管理增强插件，文献笔记一体化",
+          "stars": 8538
+        },
+        {
+          "repo": "MuiseDestiny/zotero-gpt",
+          "desc": "在 Zotero 里用 GPT 辅助读文献、总结与问答",
+          "stars": 7556
+        },
+        {
+          "repo": "l0o0/jasminum",
+          "desc": "Zotero 中文插件，自动识别与抓取知网文献元数据",
+          "stars": 7405
+        },
+        {
+          "repo": "retorquere/zotero-better-bibtex",
+          "desc": "Zotero 的 BibTeX / BibLaTeX 导出插件，LaTeX 写论文好搭档",
+          "stars": 7373
+        },
+        {
+          "repo": "zotero-chinese/styles",
+          "desc": "Zotero 中文社区 CSL 样式库，含 GB/T 7714 等毕业论文标准格式",
+          "stars": 6358
+        },
+        {
+          "repo": "zotero-chinese/zotero-plugins",
+          "desc": "Zotero 中文插件合集清单，快速找到需要的插件",
+          "stars": 712
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "emoji": "📖",
+      "name": "备考与记忆",
+      "tagline": "教资笔试、学科知识与英语单词，用间隔重复和 AI 陪读记得更牢。",
+      "projects": [
+        {
+          "repo": "ankitects/anki",
+          "desc": "智能间隔重复记忆卡片软件，背书、背单词、教资知识点全靠它",
+          "stars": 33558
+        },
+        {
+          "repo": "RealKai42/qwerty-learner",
+          "desc": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件",
+          "stars": 24222
+        },
+        {
+          "repo": "ankidroid/Anki-Android",
+          "desc": "Anki 的 Android 客户端，手机端随时复习卡片",
+          "stars": 12488
+        },
+        {
+          "repo": "mengxi-ream/read-frog",
+          "desc": "开源 AI 语言学习与闪卡工具，沉浸式翻译的替代方案（陪读蛙）",
+          "stars": 10732
+        },
+        {
+          "repo": "kevin2li/PDF-Guru",
+          "desc": "PDF 与 Anki 的知识转换工具，把资料变成可复习的卡片",
+          "stars": 4265
+        },
+        {
+          "repo": "st3v3nmw/obsidian-spaced-repetition",
+          "desc": "在 Obsidian 中用间隔重复复习卡片与整篇笔记",
+          "stars": 2641
+        }
+      ]
+    },
+    {
+      "id": "design-assets",
+      "emoji": "🎨",
+      "name": "字体与设计素材",
+      "tagline": "免费可商用字体、科研图标与配图素材，让 PPT 和讲义颜值翻倍。",
+      "projects": [
+        {
+          "repo": "upscayl/upscayl",
+          "desc": "免费开源 AI 图片超分辨率放大，模糊的课件配图一键变清晰",
+          "stars": 54456
+        },
+        {
+          "repo": "lxgw/LxgwWenKai",
+          "desc": "霞鹜文楷：开源中文楷体，课件、讲义与文档的优雅字体",
+          "stars": 27555
+        },
+        {
+          "repo": "adobe-fonts/source-han-sans",
+          "desc": "思源黑体：免费可商用的现代中文黑体，PPT 正文首选",
+          "stars": 17592
+        },
+        {
+          "repo": "microsoft/fluentui-emoji",
+          "desc": "微软 Fluent 风格 emoji 素材库，给 PPT 和讲义加点精致图标",
+          "stars": 10310
+        },
+        {
+          "repo": "adobe-fonts/source-han-serif",
+          "desc": "思源宋体：免费可商用的中文宋体，正式文档与 PPT 标题大气耐看",
+          "stars": 9905
+        },
+        {
+          "repo": "jaywcjlove/free-font",
+          "desc": "免费可商用中英文字体合集，做 PPT 再也不怕字体侵权",
+          "stars": 4129
+        },
+        {
+          "repo": "duerrsimon/bioicons",
+          "desc": "免费开源的化学与生物科研图标库，做课件示意图超好用",
+          "stars": 1822
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "emoji": "⚡",
+      "name": "通用效率工具",
+      "tagline": "Windows 效率增强、跨设备传文件、截图与阅读翻译。",
+      "projects": [
+        {
+          "repo": "microsoft/PowerToys",
+          "desc": "微软官方 Windows 效率增强套件：窗口布局、取色、OCR 文字提取等",
+          "stars": 142445
+        },
+        {
+          "repo": "localsend/localsend",
+          "desc": "开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件",
+          "stars": 104428
+        },
+        {
+          "repo": "ShareX/ShareX",
+          "desc": "免费开源截图与录屏工具，一键截取任意区域并自动保存",
+          "stars": 42347
+        },
+        {
+          "repo": "koodo-reader/koodo-reader",
+          "desc": "现代电子书管理与阅读器，支持多端同步与备份",
+          "stars": 29207
+        },
+        {
+          "repo": "nextai-translator/nextai-translator",
+          "desc": "基于大模型的划词翻译浏览器插件与跨平台桌面应用，读英文资料方便",
+          "stars": 25138
+        },
+        {
+          "repo": "sumatrapdfreader/sumatrapdf",
+          "desc": "轻量快速的 PDF / EPUB 阅读器，打开大教材毫不卡顿",
+          "stars": 18259
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>
+(() => {
+  'use strict';
+
+  const DATA = JSON.parse(document.getElementById('gems-data').textContent);
+  const all = [];
+  for (const category of DATA.categories) {
+    for (const project of category.projects) {
+      all.push({
+        repo: project.repo,
+        desc: project.desc,
+        stars: project.stars,
+        category: category.name,
+        emoji: category.emoji,
+        catId: category.id
+      });
+    }
+  }
+
+  const fmt = (n) => n >= 10000
+    ? (n / 10000).toFixed(1) + ' 万'
+    : n >= 1000
+      ? (n / 1000).toFixed(1) + 'k'
+      : String(n);
+
+  const esc = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[ch]));
+
+  const $ = (id) => document.getElementById(id);
+  const grid = $('grid');
+  const empty = $('empty');
+  const countEl = $('count');
+  const searchEl = $('search');
+  const chipsEl = $('chips');
+  const state = { cat: 'all', q: '' };
+
+  $('stat-projects').textContent = DATA.totals.projects;
+  $('stat-stars').textContent = fmt(DATA.totals.stars);
+  $('stat-categories').textContent = DATA.totals.categories;
+  $('updated').textContent = DATA.updated;
+
+  const chipDefs = [{ id: 'all', emoji: '✨', name: '全部' }].concat(
+    DATA.categories.map((c) => ({ id: c.id, emoji: c.emoji, name: c.name }))
+  );
+
+  chipsEl.innerHTML = chipDefs.map((c) =>
+    `<button type="button" class="chip-btn${c.id === 'all' ? ' active' : ''}" data-cat="${esc(c.id)}">${c.emoji} ${esc(c.name)}</button>`
+  ).join('');
+
+  function card(project) {
+    const repo = esc(project.repo);
+    return `<article class="card">
+      <div class="card-top">
+        <a class="repo" href="https://github.com/${repo}" target="_blank" rel="noopener">${repo}</a>
+        <a class="stars" href="https://github.com/${repo}/stargazers" target="_blank" rel="noopener" title="${project.stars} stars">⭐ ${fmt(project.stars)}</a>
+      </div>
+      <p class="desc">${esc(project.desc)}</p>
+      <span class="chip">${project.emoji} ${esc(project.category)}</span>
+    </article>`;
+  }
+
+  function render() {
+    const query = state.q.trim().toLowerCase();
+    const matches = all.filter((project) => {
+      if (state.cat !== 'all' && project.catId !== state.cat) return false;
+      if (!query) return true;
+      return (project.repo + ' ' + project.desc + ' ' + project.category)
+        .toLowerCase()
+        .includes(query);
+    });
+
+    countEl.textContent = `显示 ${matches.length} / ${all.length} 个项目`;
+    grid.innerHTML = '';
+    empty.hidden = matches.length > 0;
+    if (!matches.length) return;
+
+    if (query) {
+      const section = document.createElement('section');
+      section.className = 'section';
+      const items = matches.slice().sort((a, b) => b.stars - a.stars);
+      section.innerHTML = `<div class="cards">${items.map(card).join('')}</div>`;
+      grid.appendChild(section);
+      return;
+    }
+
+    for (const category of DATA.categories) {
+      if (state.cat !== 'all' && category.id !== state.cat) continue;
+      const items = category.projects.slice().sort((a, b) => b.stars - a.stars);
+      const section = document.createElement('section');
+      section.className = 'section';
+      section.id = category.id;
+      section.innerHTML = `
+        <div class="section-head"><h2>${category.emoji} ${esc(category.name)}</h2><span class="num">${items.length} 个</span></div>
+        <p class="tagline">${esc(category.tagline)}</p>
+        <div class="cards">${items.map((project) => card({
+          ...project,
+          category: category.name,
+          emoji: category.emoji,
+          catId: category.id
+        })).join('')}</div>`;
+      grid.appendChild(section);
+    }
+  }
+
+  chipsEl.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-cat]');
+    if (!button) return;
+    state.cat = button.dataset.cat;
+    chipsEl.querySelectorAll('.chip-btn').forEach((item) => {
+      item.classList.toggle('active', item === button);
+    });
+    render();
+  });
+
+  searchEl.addEventListener('input', (event) => {
+    state.q = event.target.value;
+    render();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === '/' && document.activeElement !== searchEl) {
+      event.preventDefault();
+      searchEl.focus();
+      searchEl.select();
+    }
+    if (event.key === 'Escape' && document.activeElement === searchEl) {
+      searchEl.value = '';
+      state.q = '';
+      searchEl.blur();
+      render();
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
