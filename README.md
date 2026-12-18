@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **306 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-17** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-18** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -137,7 +137,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 20.2 万 | 微软出品：把各类文件和 Office 文档一键转成 Markdown |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 20.3 万 | 微软出品：把各类文件和 Office 文档一键转成 Markdown |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | ⭐ 9.5 万 | 百度飞桨 OCR 工具包，把 PDF 和图片转成结构化数据，支持 100+ 语言 |
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 8.5 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
 | [docling-project/docling](https://github.com/docling-project/docling) | ⭐ 7.2 万 | 文档解析与转换利器，为生成式 AI 准备干净的文档数据 |
@@ -192,8 +192,8 @@
 | [3b1b/manim](https://github.com/3b1b/manim) | ⭐ 9.8 万 | 3Blue1Brown 的数学动画引擎，制作讲解视频与教学动画的天花板 |
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.4 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
-| [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 721 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 698 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 720 | Avogadro 的 3D 渲染、可视化与数据分析库 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 700 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
 | [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 278 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
@@ -321,7 +321,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | ⭐ 14.2 万 | 微软官方 Windows 效率增强套件：窗口布局、取色、OCR 文字提取等 |
-| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 10.4 万 | 开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件 |
+| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 10.5 万 | 开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件 |
 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 4.2 万 | 免费开源截图与录屏工具，一键截取任意区域并自动保存 |
 | [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) | ⭐ 2.9 万 | 现代电子书管理与阅读器，支持多端同步与备份 |
 | [nextai-translator/nextai-translator](https://github.com/nextai-translator/nextai-translator) | ⭐ 2.5 万 | 基于大模型的划词翻译浏览器插件与跨平台桌面应用，读英文资料方便 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-17。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-18。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
