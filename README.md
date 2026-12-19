@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **306 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-18** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-19** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -70,9 +70,9 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | ⭐ 8.5 万 | AI 把文档或主题直接做成原生 PowerPoint，支持形状、动画、图表与自定义模板 |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | ⭐ 8.6 万 | AI 把文档或主题直接做成原生 PowerPoint，支持形状、动画、图表与自定义模板 |
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | ⭐ 3.5 万 | 借助编程 Agent 的前端技能，在网页上生成漂亮幻灯片 |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | ⭐ 3.2 万 | 花叔 Design：一句话生成可编辑 PPTX、信息图、封面与动画等设计交付物 |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | ⭐ 3.3 万 | 花叔 Design：一句话生成可编辑 PPTX、信息图、封面与动画等设计交付物 |
 | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | ⭐ 3.1 万 | 归藏 PPT Skill：让 AI Agent 生成杂志风、瑞士风的高质感 HTML 幻灯片 |
 | [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | ⭐ 1.6 万 | 一站式 AI PPT 应用：上传模板和素材，一句话生成大纲并可导出可编辑 PPT |
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | ⭐ 1.5 万 | 免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手 |
@@ -98,7 +98,7 @@
 | [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | ⭐ 1.6 万 | 给 Markdown 加超能力：从想法到论文、演示、网站、书籍一站搞定 |
 | [marp-team/marp](https://github.com/marp-team/marp) | ⭐ 1.3 万 | Markdown 演示文稿生态入口，用 Markdown 写 PPT 并导出 PDF / PPTX |
 | [maaslalani/slides](https://github.com/maaslalani/slides) | ⭐ 1.2 万 | 终端里的 Markdown 演示工具，极客风的课堂演示方案 |
-| [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) | ⭐ 9.5 k | 在线 PowerPoint 编辑器，复刻常用功能，支持 AI PPT 与本地 PPTX 预览 |
+| [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) | ⭐ 9.6 k | 在线 PowerPoint 编辑器，复刻常用功能，支持 AI PPT 与本地 PPTX 预览 |
 | [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) | ⭐ 6.5 k | 用 JavaScript 生成 PowerPoint 的库，可批量生成与数据驱动出图 |
 | [scanny/python-pptx](https://github.com/scanny/python-pptx) | ⭐ 3.6 k | 用 Python 创建和编辑 PowerPoint 的经典库，自动化生成课件的好帮手 |
 
@@ -163,7 +163,7 @@
 | --- | ---: | --- |
 | [deepchem/deepchem](https://github.com/deepchem/deepchem) | ⭐ 7.2 k | 面向药物发现、量子化学与材料科学的深度学习平台 |
 | [rdkit/rdkit](https://github.com/rdkit/rdkit) | ⭐ 3.7 k | 化学信息学事实标准工具包，分子读写、描述符计算与结构处理 |
-| [chemprop/chemprop](https://github.com/chemprop/chemprop) | ⭐ 2.5 k | 用消息传递神经网络预测分子性质，化学 + AI 科研入门常用 |
+| [chemprop/chemprop](https://github.com/chemprop/chemprop) | ⭐ 2.6 k | 用消息传递神经网络预测分子性质，化学 + AI 科研入门常用 |
 | [openmm/openmm](https://github.com/openmm/openmm) | ⭐ 2.1 k | 高性能 GPU 分子模拟工具包，计算化学与分子动力学研究必备 |
 | [pyscf/pyscf](https://github.com/pyscf/pyscf) | ⭐ 1.8 k | Python 量子化学模块，写几行代码就能做量化计算 |
 | [lmmentel/awesome-python-chemistry](https://github.com/lmmentel/awesome-python-chemistry) | ⭐ 1.5 k | Python 化学相关包与工具清单，想用编程解决化学问题从这里找 |
@@ -171,7 +171,7 @@
 | [psi4/psi4](https://github.com/psi4/psi4) | ⭐ 1.3 k | 开源量子化学电子结构计算软件，C++ 内核 + Python 驱动 |
 | [3dmol/3Dmol.js](https://github.com/3dmol/3Dmol.js) | ⭐ 1.0 k | WebGL 加速的分子图形库，在网页里展示可旋转的 3D 分子 |
 | [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 962 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
-| [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 736 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
+| [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 737 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
 | [bjodah/chempy](https://github.com/bjodah/chempy) | ⭐ 659 | Python 化学计算包：化学计量、平衡、动力学与单位换算 |
 | [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 436 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
 | [lmmentel/mendeleev](https://github.com/lmmentel/mendeleev) | ⭐ 310 | Python 元素周期表库，查询元素、离子、同位素的各种物性数据 |
@@ -192,7 +192,7 @@
 | [3b1b/manim](https://github.com/3b1b/manim) | ⭐ 9.8 万 | 3Blue1Brown 的数学动画引擎，制作讲解视频与教学动画的天花板 |
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.4 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
-| [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 720 | Avogadro 的 3D 渲染、可视化与数据分析库 |
+| [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 722 | Avogadro 的 3D 渲染、可视化与数据分析库 |
 | [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 700 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
@@ -233,7 +233,7 @@
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | ⭐ 9.2 万 | 用文本生成流程图、时序图、思维导图，Markdown 里直接画图 |
 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐ 8.3 万 | 下一代知识库：笔记、白板、文档一体，隐私优先可自托管 |
 | [marktext/marktext](https://github.com/marktext/marktext) | ⭐ 6.5 万 | 简洁优雅的 Markdown 编辑器，支持 Windows / macOS / Linux |
-| [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | ⭐ 6.4 万 | draw.io 官方桌面版，画流程图、实验装置图与结构示意图 |
+| [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | ⭐ 6.5 万 | draw.io 官方桌面版，画流程图、实验装置图与结构示意图 |
 | [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | ⭐ 4.8 万 | 开源、隐私优先的知识工作空间，支持块级引用与本地存储 |
 | [plait-board/drawnix](https://github.com/plait-board/drawnix) | ⭐ 1.5 万 | 一体化开源白板：思维导图、流程图、自由画一个都不少 |
 | [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) | ⭐ 1.4 万 | 面向学术写作的一站式 Markdown 工作台，支持引用与导出 |
@@ -267,7 +267,7 @@
 | [l0o0/jasminum](https://github.com/l0o0/jasminum) | ⭐ 7.4 k | Zotero 中文插件，自动识别与抓取知网文献元数据 |
 | [retorquere/zotero-better-bibtex](https://github.com/retorquere/zotero-better-bibtex) | ⭐ 7.4 k | Zotero 的 BibTeX / BibLaTeX 导出插件，LaTeX 写论文好搭档 |
 | [zotero-chinese/styles](https://github.com/zotero-chinese/styles) | ⭐ 6.4 k | Zotero 中文社区 CSL 样式库，含 GB/T 7714 等毕业论文标准格式 |
-| [zotero-chinese/zotero-plugins](https://github.com/zotero-chinese/zotero-plugins) | ⭐ 712 | Zotero 中文插件合集清单，快速找到需要的插件 |
+| [zotero-chinese/zotero-plugins](https://github.com/zotero-chinese/zotero-plugins) | ⭐ 711 | Zotero 中文插件合集清单，快速找到需要的插件 |
 
 [↑ 返回目录](#toc)
 
@@ -300,7 +300,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [upscayl/upscayl](https://github.com/upscayl/upscayl) | ⭐ 5.4 万 | 免费开源 AI 图片超分辨率放大，模糊的课件配图一键变清晰 |
+| [upscayl/upscayl](https://github.com/upscayl/upscayl) | ⭐ 5.5 万 | 免费开源 AI 图片超分辨率放大，模糊的课件配图一键变清晰 |
 | [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | ⭐ 2.8 万 | 霞鹜文楷：开源中文楷体，课件、讲义与文档的优雅字体 |
 | [adobe-fonts/source-han-sans](https://github.com/adobe-fonts/source-han-sans) | ⭐ 1.8 万 | 思源黑体：免费可商用的现代中文黑体，PPT 正文首选 |
 | [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) | ⭐ 1.0 万 | 微软 Fluent 风格 emoji 素材库，给 PPT 和讲义加点精致图标 |
@@ -320,7 +320,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | ⭐ 14.2 万 | 微软官方 Windows 效率增强套件：窗口布局、取色、OCR 文字提取等 |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | ⭐ 14.3 万 | 微软官方 Windows 效率增强套件：窗口布局、取色、OCR 文字提取等 |
 | [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 10.5 万 | 开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件 |
 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 4.2 万 | 免费开源截图与录屏工具，一键截取任意区域并自动保存 |
 | [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) | ⭐ 2.9 万 | 现代电子书管理与阅读器，支持多端同步与备份 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-18。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-19。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
