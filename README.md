@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-059669?style=for-the-badge&logo=github)](https://hjh5461.github.io/chem-teacher-toolbox/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/chem-teacher-toolbox?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/chem-teacher-toolbox/commits/main)
 
-📊 **113** 个实用项目 · ⭐ 合计 **306 万** 星 · 🗂️ **12** 个分类
+📊 **113** 个实用项目 · ⭐ 合计 **307 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-20** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-21** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -75,7 +75,7 @@
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | ⭐ 3.3 万 | 花叔 Design：一句话生成可编辑 PPTX、信息图、封面与动画等设计交付物 |
 | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | ⭐ 3.2 万 | 归藏 PPT Skill：让 AI Agent 生成杂志风、瑞士风的高质感 HTML 幻灯片 |
 | [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | ⭐ 1.6 万 | 一站式 AI PPT 应用：上传模板和素材，一句话生成大纲并可导出可编辑 PPT |
-| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | ⭐ 1.5 万 | 免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手 |
+| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | ⭐ 1.6 万 | 免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手 |
 | [tw93/Kami](https://github.com/tw93/Kami) | ⭐ 1.3 万 | 给 AI Agent 用的排版规则与模板，导出 PDF、PNG 与可编辑 PowerPoint |
 | [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | ⭐ 8.6 k | GPT-Image-2 PPT 技能：在 Codex 等 Agent 中生成图片型 PowerPoint 演示 |
 | [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | ⭐ 4.6 k | AI 友好的 PPT 构建技能：17 套中文 PPTX 模板，支持无损改文字（个人/科研用途） |
@@ -162,7 +162,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [deepchem/deepchem](https://github.com/deepchem/deepchem) | ⭐ 7.2 k | 面向药物发现、量子化学与材料科学的深度学习平台 |
-| [rdkit/rdkit](https://github.com/rdkit/rdkit) | ⭐ 3.7 k | 化学信息学事实标准工具包，分子读写、描述符计算与结构处理 |
+| [rdkit/rdkit](https://github.com/rdkit/rdkit) | ⭐ 3.8 k | 化学信息学事实标准工具包，分子读写、描述符计算与结构处理 |
 | [chemprop/chemprop](https://github.com/chemprop/chemprop) | ⭐ 2.6 k | 用消息传递神经网络预测分子性质，化学 + AI 科研入门常用 |
 | [openmm/openmm](https://github.com/openmm/openmm) | ⭐ 2.1 k | 高性能 GPU 分子模拟工具包，计算化学与分子动力学研究必备 |
 | [pyscf/pyscf](https://github.com/pyscf/pyscf) | ⭐ 1.8 k | Python 量子化学模块，写几行代码就能做量化计算 |
@@ -171,10 +171,10 @@
 | [psi4/psi4](https://github.com/psi4/psi4) | ⭐ 1.3 k | 开源量子化学电子结构计算软件，C++ 内核 + Python 驱动 |
 | [3dmol/3Dmol.js](https://github.com/3dmol/3Dmol.js) | ⭐ 1.0 k | WebGL 加速的分子图形库，在网页里展示可旋转的 3D 分子 |
 | [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 963 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
-| [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 737 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
+| [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 738 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
 | [bjodah/chempy](https://github.com/bjodah/chempy) | ⭐ 659 | Python 化学计算包：化学计量、平衡、动力学与单位换算 |
-| [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 436 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
-| [lmmentel/mendeleev](https://github.com/lmmentel/mendeleev) | ⭐ 310 | Python 元素周期表库，查询元素、离子、同位素的各种物性数据 |
+| [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 437 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
+| [lmmentel/mendeleev](https://github.com/lmmentel/mendeleev) | ⭐ 311 | Python 元素周期表库，查询元素、离子、同位素的各种物性数据 |
 | [mhchem/MathJax-mhchem](https://github.com/mhchem/MathJax-mhchem) | ⭐ 108 | MathJax 化学方程式扩展，在网页和 Markdown 里漂亮地排版化学式 |
 
 [↑ 返回目录](#toc)
@@ -192,7 +192,7 @@
 | [3b1b/manim](https://github.com/3b1b/manim) | ⭐ 9.8 万 | 3Blue1Brown 的数学动画引擎，制作讲解视频与教学动画的天花板 |
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
-| [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 723 | Avogadro 的 3D 渲染、可视化与数据分析库 |
+| [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 725 | Avogadro 的 3D 渲染、可视化与数据分析库 |
 | [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 700 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-20。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-21。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
