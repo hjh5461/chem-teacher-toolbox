@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **307 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-21** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-22** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -78,7 +78,7 @@
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | ⭐ 1.6 万 | 免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手 |
 | [tw93/Kami](https://github.com/tw93/Kami) | ⭐ 1.3 万 | 给 AI Agent 用的排版规则与模板，导出 PDF、PNG 与可编辑 PowerPoint |
 | [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | ⭐ 8.6 k | GPT-Image-2 PPT 技能：在 Codex 等 Agent 中生成图片型 PowerPoint 演示 |
-| [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | ⭐ 4.6 k | AI 友好的 PPT 构建技能：17 套中文 PPTX 模板，支持无损改文字（个人/科研用途） |
+| [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | ⭐ 4.7 k | AI 友好的 PPT 构建技能：17 套中文 PPTX 模板，支持无损改文字（个人/科研用途） |
 | [sligter/LandPPT](https://github.com/sligter/LandPPT) | ⭐ 3.7 k | 基于大模型的演示文稿生成平台，自动把文档内容转成专业 PPT |
 
 [↑ 返回目录](#toc)
@@ -139,7 +139,7 @@
 | --- | ---: | --- |
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 20.3 万 | 微软出品：把各类文件和 Office 文档一键转成 Markdown |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | ⭐ 9.5 万 | 百度飞桨 OCR 工具包，把 PDF 和图片转成结构化数据，支持 100+ 语言 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 8.5 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 8.6 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
 | [docling-project/docling](https://github.com/docling-project/docling) | ⭐ 7.2 万 | 文档解析与转换利器，为生成式 AI 准备干净的文档数据 |
 | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | ⭐ 5.0 万 | 开源免费离线 OCR：截屏、批量图片、PDF 识别，自动排除水印页眉页脚 |
 | [datalab-to/marker](https://github.com/datalab-to/marker) | ⭐ 4.1 万 | 高精度 PDF 转 Markdown + JSON，公式、表格、图片都能保留 |
@@ -170,7 +170,7 @@
 | [openbabel/openbabel](https://github.com/openbabel/openbabel) | ⭐ 1.4 k | 化学数据格式「翻译官」，支持数千种分子格式互转 |
 | [psi4/psi4](https://github.com/psi4/psi4) | ⭐ 1.3 k | 开源量子化学电子结构计算软件，C++ 内核 + Python 驱动 |
 | [3dmol/3Dmol.js](https://github.com/3dmol/3Dmol.js) | ⭐ 1.0 k | WebGL 加速的分子图形库，在网页里展示可旋转的 3D 分子 |
-| [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 963 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
+| [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 964 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
 | [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 738 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
 | [bjodah/chempy](https://github.com/bjodah/chempy) | ⭐ 659 | Python 化学计算包：化学计量、平衡、动力学与单位换算 |
 | [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 437 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
@@ -193,7 +193,7 @@
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 725 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 700 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 701 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
 | [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 278 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
@@ -322,7 +322,7 @@
 | --- | ---: | --- |
 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | ⭐ 14.3 万 | 微软官方 Windows 效率增强套件：窗口布局、取色、OCR 文字提取等 |
 | [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 10.5 万 | 开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件 |
-| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 4.2 万 | 免费开源截图与录屏工具，一键截取任意区域并自动保存 |
+| [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 4.3 万 | 免费开源截图与录屏工具，一键截取任意区域并自动保存 |
 | [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) | ⭐ 2.9 万 | 现代电子书管理与阅读器，支持多端同步与备份 |
 | [nextai-translator/nextai-translator](https://github.com/nextai-translator/nextai-translator) | ⭐ 2.5 万 | 基于大模型的划词翻译浏览器插件与跨平台桌面应用，读英文资料方便 |
 | [sumatrapdfreader/sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf) | ⭐ 1.8 万 | 轻量快速的 PDF / EPUB 阅读器，打开大教材毫不卡顿 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-21。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-22。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
