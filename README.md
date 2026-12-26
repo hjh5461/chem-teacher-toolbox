@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **308 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-25** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-26** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -114,15 +114,15 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | ⭐ 3.9 万 | 免费开源文件转换器，离线拖拽即可转换 300+ 格式（Word / PPT / PDF / 图片等） |
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | ⭐ 4.0 万 | 免费开源文件转换器，离线拖拽即可转换 300+ 格式（Word / PPT / PDF / 图片等） |
 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | ⭐ 3.4 万 | 专为 AI Agent 打造的 Office 套件，无需安装 Office 即可读写 Word / Excel / PPT |
 | [dream-num/univer](https://github.com/dream-num/univer) | ⭐ 3.3 万 | 开源 Office SDK，把编辑、计算、协作和文件处理能力嵌入应用 |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | ⭐ 2.4 万 | 把 Word、PowerPoint、Excel、PDF、EPUB 转成干净 Markdown 的工具 |
 | [kekingcn/kkFileView](https://github.com/kekingcn/kkFileView) | ⭐ 1.5 万 | 通用文件在线预览项目，支持 Office、PDF、图片、压缩包等格式在线预览 |
 | [LaoFeng-mouse/flyingmouse-format](https://github.com/LaoFeng-mouse/flyingmouse-format) | ⭐ 7.6 k | 飞鼠格式：Windows 免费离线格式转换工具，支持文档 / 表格 / PPT / PDF 互转与 OCR |
 | [mwilliamson/mammoth.js](https://github.com/mwilliamson/mammoth.js) | ⭐ 6.4 k | 把 Word .docx 文档转成干净 HTML，适合发布到网页或公众号 |
-| [dolanmiu/docx](https://github.com/dolanmiu/docx) | ⭐ 6.0 k | 用 JS / TS 优雅地生成和修改 .docx 文档，适合批量生成教案与证书 |
 | [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | ⭐ 6.0 k | 开源桌面办公套件，支持文档、表格、演示、PDF 表单，兼容 Office 格式 |
+| [dolanmiu/docx](https://github.com/dolanmiu/docx) | ⭐ 6.0 k | 用 JS / TS 优雅地生成和修改 .docx 文档，适合批量生成教案与证书 |
 | [python-openxml/python-docx](https://github.com/python-openxml/python-docx) | ⭐ 5.8 k | 用 Python 创建和修改 Word 文档的经典库，自动排版、批量替换轻松搞定 |
 
 [↑ 返回目录](#toc)
@@ -193,10 +193,10 @@
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 726 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 703 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 704 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
-| [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 278 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
+| [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 279 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
 
 [↑ 返回目录](#toc)
 
@@ -260,7 +260,7 @@
 | [overleaf/overleaf](https://github.com/overleaf/overleaf) | ⭐ 1.8 万 | 开源在线协作 LaTeX 编辑器，写论文与课程报告 |
 | [rendercv/rendercv](https://github.com/rendercv/rendercv) | ⭐ 1.8 万 | 面向学术与工程背景的简历生成器，用 YAML 生成漂亮 CV |
 | [zotero/zotero](https://github.com/zotero/zotero) | ⭐ 1.6 万 | 免费易用的文献管理工具：收集、整理、批注、引用与共享 |
-| [windingwind/zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | ⭐ 1.2 万 | Zotero 划词翻译插件，支持 20+ 翻译服务，读外文文献必备 |
+| [windingwind/zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | ⭐ 1.3 万 | Zotero 划词翻译插件，支持 20+ 翻译服务，读外文文献必备 |
 | [guaguastandup/zotero-pdf2zh](https://github.com/guaguastandup/zotero-pdf2zh) | ⭐ 9.0 k | Zotero 的 PDF 多语言翻译插件，保留排版双语对照 |
 | [windingwind/zotero-better-notes](https://github.com/windingwind/zotero-better-notes) | ⭐ 8.6 k | Zotero 笔记管理增强插件，文献笔记一体化 |
 | [MuiseDestiny/zotero-gpt](https://github.com/MuiseDestiny/zotero-gpt) | ⭐ 7.6 k | 在 Zotero 里用 GPT 辅助读文献、总结与问答 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-25。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-26。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
