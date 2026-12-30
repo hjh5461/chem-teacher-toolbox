@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **309 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-29** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-30** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -193,7 +193,7 @@
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 726 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 708 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 709 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
 | [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 280 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
@@ -267,7 +267,7 @@
 | [l0o0/jasminum](https://github.com/l0o0/jasminum) | ⭐ 7.4 k | Zotero 中文插件，自动识别与抓取知网文献元数据 |
 | [retorquere/zotero-better-bibtex](https://github.com/retorquere/zotero-better-bibtex) | ⭐ 7.4 k | Zotero 的 BibTeX / BibLaTeX 导出插件，LaTeX 写论文好搭档 |
 | [zotero-chinese/styles](https://github.com/zotero-chinese/styles) | ⭐ 6.4 k | Zotero 中文社区 CSL 样式库，含 GB/T 7714 等毕业论文标准格式 |
-| [zotero-chinese/zotero-plugins](https://github.com/zotero-chinese/zotero-plugins) | ⭐ 713 | Zotero 中文插件合集清单，快速找到需要的插件 |
+| [zotero-chinese/zotero-plugins](https://github.com/zotero-chinese/zotero-plugins) | ⭐ 714 | Zotero 中文插件合集清单，快速找到需要的插件 |
 
 [↑ 返回目录](#toc)
 
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-29。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-30。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
