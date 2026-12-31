@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **309 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-30** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2026-12-31** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -77,7 +77,7 @@
 | [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | ⭐ 1.6 万 | 一站式 AI PPT 应用：上传模板和素材，一句话生成大纲并可导出可编辑 PPT |
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | ⭐ 1.6 万 | 免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手 |
 | [tw93/Kami](https://github.com/tw93/Kami) | ⭐ 1.3 万 | 给 AI Agent 用的排版规则与模板，导出 PDF、PNG 与可编辑 PowerPoint |
-| [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | ⭐ 8.7 k | GPT-Image-2 PPT 技能：在 Codex 等 Agent 中生成图片型 PowerPoint 演示 |
+| [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | ⭐ 8.8 k | GPT-Image-2 PPT 技能：在 Codex 等 Agent 中生成图片型 PowerPoint 演示 |
 | [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | ⭐ 4.7 k | AI 友好的 PPT 构建技能：17 套中文 PPTX 模板，支持无损改文字（个人/科研用途） |
 | [sligter/LandPPT](https://github.com/sligter/LandPPT) | ⭐ 3.7 k | 基于大模型的演示文稿生成平台，自动把文档内容转成专业 PPT |
 
@@ -95,7 +95,7 @@
 | --- | ---: | --- |
 | [hakimel/reveal.js](https://github.com/hakimel/reveal.js) | ⭐ 7.3 万 | 经典的 HTML 演示框架，用网页做幻灯片，支持 Markdown 与丰富插件 |
 | [slidevjs/slidev](https://github.com/slidevjs/slidev) | ⭐ 5.0 万 | 面向开发者的 Markdown 演示文稿工具，写 Markdown 就能做幻灯片 |
-| [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | ⭐ 1.6 万 | 给 Markdown 加超能力：从想法到论文、演示、网站、书籍一站搞定 |
+| [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | ⭐ 1.7 万 | 给 Markdown 加超能力：从想法到论文、演示、网站、书籍一站搞定 |
 | [marp-team/marp](https://github.com/marp-team/marp) | ⭐ 1.3 万 | Markdown 演示文稿生态入口，用 Markdown 写 PPT 并导出 PDF / PPTX |
 | [maaslalani/slides](https://github.com/maaslalani/slides) | ⭐ 1.2 万 | 终端里的 Markdown 演示工具，极客风的课堂演示方案 |
 | [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) | ⭐ 9.6 k | 在线 PowerPoint 编辑器，复刻常用功能，支持 AI PPT 与本地 PPTX 预览 |
@@ -137,9 +137,9 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 20.5 万 | 微软出品：把各类文件和 Office 文档一键转成 Markdown |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 20.6 万 | 微软出品：把各类文件和 Office 文档一键转成 Markdown |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | ⭐ 9.5 万 | 百度飞桨 OCR 工具包，把 PDF 和图片转成结构化数据，支持 100+ 语言 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 8.9 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 9.0 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
 | [docling-project/docling](https://github.com/docling-project/docling) | ⭐ 7.3 万 | 文档解析与转换利器，为生成式 AI 准备干净的文档数据 |
 | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | ⭐ 5.0 万 | 开源免费离线 OCR：截屏、批量图片、PDF 识别，自动排除水印页眉页脚 |
 | [datalab-to/marker](https://github.com/datalab-to/marker) | ⭐ 4.1 万 | 高精度 PDF 转 Markdown + JSON，公式、表格、图片都能保留 |
@@ -193,7 +193,7 @@
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 726 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 709 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 708 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
 | [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 280 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
@@ -321,7 +321,7 @@
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | ⭐ 14.3 万 | 微软官方 Windows 效率增强套件：窗口布局、取色、OCR 文字提取等 |
-| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 10.7 万 | 开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件 |
+| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 10.8 万 | 开源跨平台文件互传，手机和电脑之间像 AirDrop 一样传课件 |
 | [ShareX/ShareX](https://github.com/ShareX/ShareX) | ⭐ 4.3 万 | 免费开源截图与录屏工具，一键截取任意区域并自动保存 |
 | [koodo-reader/koodo-reader](https://github.com/koodo-reader/koodo-reader) | ⭐ 2.9 万 | 现代电子书管理与阅读器，支持多端同步与备份 |
 | [nextai-translator/nextai-translator](https://github.com/nextai-translator/nextai-translator) | ⭐ 2.5 万 | 基于大模型的划词翻译浏览器插件与跨平台桌面应用，读英文资料方便 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-30。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2026-12-31。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
