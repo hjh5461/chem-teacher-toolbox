@@ -12,9 +12,9 @@
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-059669?style=for-the-badge&logo=github)](https://hjh5461.github.io/chem-teacher-toolbox/)
 [![Last Commit](https://img.shields.io/github/last-commit/hjh5461/chem-teacher-toolbox?style=for-the-badge&logo=git&label=Updated)](https://github.com/hjh5461/chem-teacher-toolbox/commits/main)
 
-📊 **113** 个实用项目 · ⭐ 合计 **309 万** 星 · 🗂️ **12** 个分类
+📊 **113** 个实用项目 · ⭐ 合计 **310 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2026-12-31** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2027-01-01** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -74,8 +74,8 @@
 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | ⭐ 3.5 万 | 借助编程 Agent 的前端技能，在网页上生成漂亮幻灯片 |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | ⭐ 3.3 万 | 花叔 Design：一句话生成可编辑 PPTX、信息图、封面与动画等设计交付物 |
 | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | ⭐ 3.2 万 | 归藏 PPT Skill：让 AI Agent 生成杂志风、瑞士风的高质感 HTML 幻灯片 |
-| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | ⭐ 1.6 万 | 一站式 AI PPT 应用：上传模板和素材，一句话生成大纲并可导出可编辑 PPT |
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | ⭐ 1.6 万 | 免费开源 AI Office 套件：文档、表格、幻灯片、PDF 编辑器，内置 AI 助手 |
+| [Anionex/banana-slides](https://github.com/Anionex/banana-slides) | ⭐ 1.6 万 | 一站式 AI PPT 应用：上传模板和素材，一句话生成大纲并可导出可编辑 PPT |
 | [tw93/Kami](https://github.com/tw93/Kami) | ⭐ 1.3 万 | 给 AI Agent 用的排版规则与模板，导出 PDF、PNG 与可编辑 PowerPoint |
 | [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | ⭐ 8.8 k | GPT-Image-2 PPT 技能：在 Codex 等 Agent 中生成图片型 PowerPoint 演示 |
 | [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | ⭐ 4.7 k | AI 友好的 PPT 构建技能：17 套中文 PPTX 模板，支持无损改文字（个人/科研用途） |
@@ -114,7 +114,7 @@
 
 | 项目 | 星标 | 一句话介绍 |
 | --- | ---: | --- |
-| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | ⭐ 4.1 万 | 免费开源文件转换器，离线拖拽即可转换 300+ 格式（Word / PPT / PDF / 图片等） |
+| [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | ⭐ 4.2 万 | 免费开源文件转换器，离线拖拽即可转换 300+ 格式（Word / PPT / PDF / 图片等） |
 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | ⭐ 3.4 万 | 专为 AI Agent 打造的 Office 套件，无需安装 Office 即可读写 Word / Excel / PPT |
 | [dream-num/univer](https://github.com/dream-num/univer) | ⭐ 3.3 万 | 开源 Office SDK，把编辑、计算、协作和文件处理能力嵌入应用 |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | ⭐ 2.4 万 | 把 Word、PowerPoint、Excel、PDF、EPUB 转成干净 Markdown 的工具 |
@@ -139,7 +139,7 @@
 | --- | ---: | --- |
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | ⭐ 20.6 万 | 微软出品：把各类文件和 Office 文档一键转成 Markdown |
 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | ⭐ 9.5 万 | 百度飞桨 OCR 工具包，把 PDF 和图片转成结构化数据，支持 100+ 语言 |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 9.0 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | ⭐ 9.1 万 | 把复杂 PDF 和 Office 文档转成 Markdown / JSON，版面还原能力强 |
 | [docling-project/docling](https://github.com/docling-project/docling) | ⭐ 7.3 万 | 文档解析与转换利器，为生成式 AI 准备干净的文档数据 |
 | [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | ⭐ 5.0 万 | 开源免费离线 OCR：截屏、批量图片、PDF 识别，自动排除水印页眉页脚 |
 | [datalab-to/marker](https://github.com/datalab-to/marker) | ⭐ 4.1 万 | 高精度 PDF 转 Markdown + JSON，公式、表格、图片都能保留 |
@@ -170,9 +170,9 @@
 | [openbabel/openbabel](https://github.com/openbabel/openbabel) | ⭐ 1.4 k | 化学数据格式「翻译官」，支持数千种分子格式互转 |
 | [psi4/psi4](https://github.com/psi4/psi4) | ⭐ 1.3 k | 开源量子化学电子结构计算软件，C++ 内核 + Python 驱动 |
 | [3dmol/3Dmol.js](https://github.com/3dmol/3Dmol.js) | ⭐ 1.0 k | WebGL 加速的分子图形库，在网页里展示可旋转的 3D 分子 |
-| [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 970 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
+| [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 969 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
 | [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 738 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
-| [bjodah/chempy](https://github.com/bjodah/chempy) | ⭐ 660 | Python 化学计算包：化学计量、平衡、动力学与单位换算 |
+| [bjodah/chempy](https://github.com/bjodah/chempy) | ⭐ 659 | Python 化学计算包：化学计量、平衡、动力学与单位换算 |
 | [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 437 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
 | [lmmentel/mendeleev](https://github.com/lmmentel/mendeleev) | ⭐ 311 | Python 元素周期表库，查询元素、离子、同位素的各种物性数据 |
 | [mhchem/MathJax-mhchem](https://github.com/mhchem/MathJax-mhchem) | ⭐ 108 | MathJax 化学方程式扩展，在网页和 Markdown 里漂亮地排版化学式 |
@@ -193,10 +193,10 @@
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 726 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 708 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
-| [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 403 | 开源交互式元素周期表，适合课堂演示与自学探索 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 707 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 404 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
-| [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 280 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
+| [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 279 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
 
 [↑ 返回目录](#toc)
 
@@ -231,8 +231,8 @@
 | --- | ---: | --- |
 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | ⭐ 13.8 万 | 手绘风虚拟白板，随手画实验装置图、概念图与课堂板书 |
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | ⭐ 9.2 万 | 用文本生成流程图、时序图、思维导图，Markdown 里直接画图 |
-| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐ 8.3 万 | 下一代知识库：笔记、白板、文档一体，隐私优先可自托管 |
-| [marktext/marktext](https://github.com/marktext/marktext) | ⭐ 6.5 万 | 简洁优雅的 Markdown 编辑器，支持 Windows / macOS / Linux |
+| [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | ⭐ 8.4 万 | 下一代知识库：笔记、白板、文档一体，隐私优先可自托管 |
+| [marktext/marktext](https://github.com/marktext/marktext) | ⭐ 6.6 万 | 简洁优雅的 Markdown 编辑器，支持 Windows / macOS / Linux |
 | [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) | ⭐ 6.5 万 | draw.io 官方桌面版，画流程图、实验装置图与结构示意图 |
 | [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | ⭐ 4.8 万 | 开源、隐私优先的知识工作空间，支持块级引用与本地存储 |
 | [plait-board/drawnix](https://github.com/plait-board/drawnix) | ⭐ 1.5 万 | 一体化开源白板：思维导图、流程图、自由画一个都不少 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2026-12-31。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2027-01-01。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
