@@ -14,7 +14,7 @@
 
 📊 **113** 个实用项目 · ⭐ 合计 **310 万** 星 · 🗂️ **12** 个分类
 
-🕒 数据更新于 **2027-01-01** · 星标数为约数，会随时间变化
+🕒 数据更新于 **2027-01-02** · 星标数为约数，会随时间变化
 
 </div>
 
@@ -173,7 +173,7 @@
 | [epam/ketcher](https://github.com/epam/ketcher) | ⭐ 969 | 基于 Web 的分子结构绘制器，在线画结构式与反应式 |
 | [Bowserinator/Periodic-Table-JSON](https://github.com/Bowserinator/Periodic-Table-JSON) | ⭐ 738 | 完整的元素周期表 JSON 数据，做课件、程序和可视化都方便 |
 | [bjodah/chempy](https://github.com/bjodah/chempy) | ⭐ 659 | Python 化学计算包：化学计量、平衡、动力学与单位换算 |
-| [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 437 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
+| [cclib/cclib](https://github.com/cclib/cclib) | ⭐ 438 | 解析与处理计算化学日志文件的工具，量化计算结果分析好帮手 |
 | [lmmentel/mendeleev](https://github.com/lmmentel/mendeleev) | ⭐ 311 | Python 元素周期表库，查询元素、离子、同位素的各种物性数据 |
 | [mhchem/MathJax-mhchem](https://github.com/mhchem/MathJax-mhchem) | ⭐ 108 | MathJax 化学方程式扩展，在网页和 Markdown 里漂亮地排版化学式 |
 
@@ -193,7 +193,7 @@
 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | ⭐ 4.5 万 | 社区维护的 Manim：用 Python 制作数学、化学教学动画的框架 |
 | [3b1b/videos](https://github.com/3b1b/videos) | ⭐ 1.2 万 | 3Blue1Brown 视频源码，跟着学如何用代码做高质量教学动画 |
 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) | ⭐ 726 | Avogadro 的 3D 渲染、可视化与数据分析库 |
-| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 707 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
+| [SeanWong17/Future-Style-Periodic-Table](https://github.com/SeanWong17/Future-Style-Periodic-Table) | ⭐ 709 | 赛博朋克风交互式周期表，支持 3D 电子排布可视化与热力图 |
 | [cagrimertbakirci/periodum](https://github.com/cagrimertbakirci/periodum) | ⭐ 404 | 开源交互式元素周期表，适合课堂演示与自学探索 |
 | [baotlake/periodic-table-pro](https://github.com/baotlake/periodic-table-pro) | ⭐ 382 | 元素周期表 Pro：高颜值化学小程序，元素属性、图片与百科齐全 |
 | [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) | ⭐ 279 | Avogadro 高级分子编辑器，跨平台分子建模与可视化 |
@@ -345,4 +345,4 @@
 
 本项目采用 [MIT License](LICENSE) 开源。
 
-> 星标数据通过 GitHub API 自动获取，更新于 2027-01-01。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
+> 星标数据通过 GitHub API 自动获取，更新于 2027-01-02。如果这份清单对你有帮助，欢迎点一个 ⭐ Star 支持一下！
